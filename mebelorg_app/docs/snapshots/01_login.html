@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход | МебельОрг</title>
+  <link rel="icon" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png">
+  <link rel="stylesheet" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/css/style.css">
+</head>
+<body>
+<main class="login-wrap">
+  <section class="login-card">
+    <div class="login-head">
+      <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png" alt="Логотип МебельОрг">
+      <div>
+        <h1 class="page-title">МебельОрг</h1>
+        <div class="muted">Вход в информационную систему</div>
+      </div>
+    </div>
+
+    
+
+    <form method="post" class="form-grid" novalidate>
+      <input type="hidden" name="csrfmiddlewaretoken" value="dCEKsRX0jVcEz48gsDtr10kpqp5APR8U2suSe60JXyekYfpD1hvULI3ivudA3zdH">
+      
+        <div class="field">
+          <label for="id_login">Логин:</label>
+          <input type="email" name="login" maxlength="320" required id="id_login">
+          
+        </div>
+      
+        <div class="field">
+          <label for="id_password">Пароль:</label>
+          <input type="password" name="password" required id="id_password">
+          
+        </div>
+      
+      <div class="actions">
+        <button type="submit">Войти</button>
+        <a class="btn-link secondary" href="/guest/">Войти как гость</a>
+      </div>
+    </form>
+  </section>
+</main>
+</body>
+</html>

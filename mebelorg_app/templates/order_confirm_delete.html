@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="panel">
+  <h2 class="page-title">Удаление заказа</h2>
+  <p>Вы собираетесь удалить заказ №{{ order.number }}.</p>
+  <p class="muted">Операция необратима.</p>
+  <form method="post" class="actions">
+    {% csrf_token %}
+    <button class="btn danger" type="submit">Удалить</button>
+    <a class="btn-link secondary" href="{% url 'order_list' %}">Назад</a>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,513 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список товаров | МебельОрг</title>
+  <link rel="icon" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png">
+  <link rel="stylesheet" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/css/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png" alt="Логотип МебельОрг">
+      <div>
+        <h1>МебельОрг</h1>
+        <div class="muted">Список товаров</div>
+      </div>
+    </div>
+    
+      <div class="user-box">
+        <strong>Никифорова Анна Семеновна</strong><br>
+        <span>Администратор</span>
+      </div>
+    
+  </header>
+
+  <main class="container">
+    
+      <nav class="toolbar panel" aria-label="Навигация">
+        <a class="btn-link secondary" href="/products/">Товары</a>
+        
+          <a class="btn-link secondary" href="/orders/">Заказы</a>
+        
+        <a class="btn-link" href="/logout/">Выйти</a>
+      </nav>
+    
+
+    
+
+    
+<div class="panel">
+  <div class="toolbar">
+    <h2 class="page-title">Список товаров</h2>
+    
+      <a class="btn-link" href="/products/add/">Добавить товар</a>
+    
+  </div>
+</div>
+
+
+  <form method="get" class="panel" data-autosubmit>
+    <div class="filters">
+      <div class="field">
+        <label for="q">Поиск</label>
+        <input id="q" type="search" name="q" value="" placeholder="Поиск по текстовым полям">
+      </div>
+      <div class="field">
+        <label for="discount">Действующая скидка</label>
+        <select id="discount" name="discount">
+          <option value="all" selected>Все диапазоны</option>
+          <option value="0-10" >0-10,99%</option>
+          <option value="11-14" >11-14,99%</option>
+          <option value="15" >15% и более</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">Сортировка</label>
+        <select id="sort" name="sort">
+          <option value="" selected>По наименованию</option>
+          <option value="price_asc" >Цена по возрастанию</option>
+          <option value="price_desc" >Цена по убыванию</option>
+          <option value="stock_asc" >Остаток по возрастанию</option>
+          <option value="stock_desc" >Остаток по убыванию</option>
+        </select>
+      </div>
+    </div>
+  </form>
+
+
+
+  <div class="panel">
+    <table class="product-table">
+      <thead>
+      <tr>
+        <th>Фото</th>
+        <th>Товар</th>
+        <th>Категория</th>
+        <th>Производитель</th>
+        <th>Поставщик</th>
+        <th>Цена</th>
+        <th>Ед.</th>
+        <th>На складе</th>
+        <th>Скидка</th>
+        <th>Действия</th>
+      </tr>
+      </thead>
+      <tbody>
+      
+        <tr class="product-row big-discount">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/5.JPG" alt="Диван, Прямой диван, Диван-кровать Сити темно-коричневый. Квест-33">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/25/edit/">
+                  <strong>Диван, Прямой диван, Диван-кровать Сити темно-коричневый. Квест-33</strong>
+                </a>
+              
+              <span class="muted">Артикул: F325D4</span>
+              <span>Прямой диван-кровать Сити - это современное и функциональное решение для вашего дома.</span>
+            </div>
+          </td>
+          <td>Диван</td>
+          <td>Инвуд</td>
+          <td>ЗолотоеРуно</td>
+          <td>
+            
+              <div><span class="price-old">14322,00 ₽</span></div>
+              <div><span class="price-final">11744,04 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>3</td>
+          <td>18,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/25/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/25/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row ">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/7.JPG" alt="Диван, Прямой диван, диван кровать, Рио симпл механизм Пантограф. Симпл-16">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/27/edit/">
+                  <strong>Диван, Прямой диван, диван кровать, Рио симпл механизм Пантограф. Симпл-16</strong>
+                </a>
+              
+              <span class="muted">Артикул: H542F5</span>
+              <span>Диван Рио симпл от &quot;Золотое Руно&quot; - это сочетание комфорта, функциональности и стильного дизайна.</span>
+            </div>
+          </td>
+          <td>Диван</td>
+          <td>Инвуд</td>
+          <td>ЗолотоеРуно</td>
+          <td>
+            
+              <div><span class="price-old">20708,00 ₽</span></div>
+              <div><span class="price-final">19879,68 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>5</td>
+          <td>4,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/27/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/27/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row ">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/10.JPG" alt="Магнитная полка, для холодильника, металл, 3шт, универсальная, чёрная">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/30/edit/">
+                  <strong>Магнитная полка, для холодильника, металл, 3шт, универсальная, чёрная</strong>
+                </a>
+              
+              <span class="muted">Артикул: J532V5</span>
+              <span>Магнитная полка для холодильника - это удобный и практичный аксессуар, который поможет организовать пространство в вашем доме.</span>
+            </div>
+          </td>
+          <td>Полка</td>
+          <td>RIDBERG</td>
+          <td>KRYLOVMANUFACTURA</td>
+          <td>
+            
+              <div><span class="price-old">1387,00 ₽</span></div>
+              <div><span class="price-final">1276,04 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>6</td>
+          <td>8,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/30/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/30/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row ">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/4.JPG" alt="Обувница RIDBERG, с вешалкой, стальная, 170x60x26 см, 5 полок, вместимость до 15 пар">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/24/edit/">
+                  <strong>Обувница RIDBERG, с вешалкой, стальная, 170x60x26 см, 5 полок, вместимость до 15 пар</strong>
+                </a>
+              
+              <span class="muted">Артикул: S432T5</span>
+              <span>Обувница Ridberg с 5 полками и вешалкой - идеальное решение для организации хранения обуви в прихожей или гардеробной.</span>
+            </div>
+          </td>
+          <td>Обувница</td>
+          <td>RIDBERG</td>
+          <td>Кромма</td>
+          <td>
+            
+              <div><span class="price-old">885,00 ₽</span></div>
+              <div><span class="price-final">752,25 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>15</td>
+          <td>15,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/24/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/24/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row ">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/8.JPG" alt="Полка настенная ромб Лофт, черная, 40 см">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/28/edit/">
+                  <strong>Полка настенная ромб Лофт, черная, 40 см</strong>
+                </a>
+              
+              <span class="muted">Артикул: C346F5</span>
+              <span>Полочки для цветов в стиле лофт. Подойдут как для цветов, так и в качестве декоративного элемента. Полки подойдут для дома, офиса, кафе, ресторана. ​</span>
+            </div>
+          </td>
+          <td>Полка</td>
+          <td>RIDBERG</td>
+          <td>KRYLOVMANUFACTURA</td>
+          <td>
+            
+              <div><span class="price-old">2843,00 ₽</span></div>
+              <div><span class="price-final">2700,85 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>4</td>
+          <td>5,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/28/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/28/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row out-of-stock">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/1.JPG" alt="Прихожая Фаворит 1 1420х2056х352ммм Дуб Делано/Цемент Светлый SV-М 1 шт">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/21/edit/">
+                  <strong>Прихожая Фаворит 1 1420х2056х352ммм Дуб Делано/Цемент Светлый SV-М 1 шт</strong>
+                </a>
+              
+              <span class="muted">Артикул: А112Т4</span>
+              <span>Удивительно функциональная и практичная прихожая Фаворит 1, обладая характерными чертами Скандинавского стиля, выглядит эффектно и способна задать тон интерьеру дома, встречая вас и ваших гостей.</span>
+            </div>
+          </td>
+          <td>Прихожая</td>
+          <td>SVМЕБЕЛЬ</td>
+          <td>Стройландия</td>
+          <td>
+            
+              <div><span class="price-old">9577,00 ₽</span></div>
+              <div><span class="price-final">8619,30 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>0</td>
+          <td>10,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/21/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/21/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row big-discount">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/2.JPG" alt="Прихожая в коридор Твист с зеркалом мебель со шкафами, 120х37х202 см">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/22/edit/">
+                  <strong>Прихожая в коридор Твист с зеркалом мебель со шкафами, 120х37х202 см</strong>
+                </a>
+              
+              <span class="muted">Артикул: G843H5</span>
+              <span>Этот стеллаж со шкафом в прихожую комнату станет отличным элементом для вашего интерьера. Мебель для дома обеспечивает удобное хранение перчаток, шапок, зонтов, сумок и других аксессуаров.</span>
+            </div>
+          </td>
+          <td>Прихожая</td>
+          <td>Мебелони</td>
+          <td>Стройландия</td>
+          <td>
+            
+              <div><span class="price-old">8803,00 ₽</span></div>
+              <div><span class="price-final">6602,25 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>9</td>
+          <td>25,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/22/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/22/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row big-discount">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/6.JPG" alt="Пуф трансформер кровать раскладушка светло-коричневый велюр">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/26/edit/">
+                  <strong>Пуф трансформер кровать раскладушка светло-коричневый велюр</strong>
+                </a>
+              
+              <span class="muted">Артикул: G432G6</span>
+              <span>Пуф трансформер 5в1 представляет собой уникальное сочетание функций, выступая в качестве пуфика, столика, кресла, шезлонга и дополнительного спального места.</span>
+            </div>
+          </td>
+          <td>Пуф</td>
+          <td>Инвуд</td>
+          <td>KRYLOVMANUFACTURA</td>
+          <td>
+            
+              <div><span class="price-old">6149,00 ₽</span></div>
+              <div><span class="price-final">4796,22 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>3</td>
+          <td>22,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/26/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/26/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row ">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/9.JPG" alt="Стулья для кухни">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/29/edit/">
+                  <strong>Стулья для кухни</strong>
+                </a>
+              
+              <span class="muted">Артикул: F256G6</span>
+              <span>Набор из четырех стульев в лофт-дизайне станет любимой мебелью для отдыха и подойдет для взрослых и детей.</span>
+            </div>
+          </td>
+          <td>Стул</td>
+          <td>RIDBERG</td>
+          <td>KRYLOVMANUFACTURA</td>
+          <td>
+            
+              <div><span class="price-old">4760,00 ₽</span></div>
+              <div><span class="price-final">4474,40 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>2</td>
+          <td>6,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/29/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/29/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+        <tr class="product-row ">
+          <td class="product-photo">
+            
+              <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/3.JPG" alt="Угловой диван Кромма Инвуд Лайт, серый двухместный диван, Velutto 32">
+            
+          </td>
+          <td>
+            <div class="stack">
+              
+                <a class="row-link" href="/products/23/edit/">
+                  <strong>Угловой диван Кромма Инвуд Лайт, серый двухместный диван, Velutto 32</strong>
+                </a>
+              
+              <span class="muted">Артикул: D325D4</span>
+              <span>Угловой диван Инвуд Лайт 2 - стильный и комфортный диван подойдет для комнаты любого размера.</span>
+            </div>
+          </td>
+          <td>Диван</td>
+          <td>Инвуд</td>
+          <td>Кромма</td>
+          <td>
+            
+              <div><span class="price-old">29125,00 ₽</span></div>
+              <div><span class="price-final">27668,75 ₽</span></div>
+            
+          </td>
+          <td>шт.</td>
+          <td>12</td>
+          <td>5,00%</td>
+          
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="/products/23/edit/">Редактировать</a>
+                <a class="btn-link danger" href="/products/23/delete/">Удалить</a>
+              </div>
+            </td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+  </div>
+
+
+
+  <script>
+    const form = document.querySelector('[data-autosubmit]');
+    let timer = null;
+    form.querySelectorAll('input, select').forEach((element) => {
+      const eventName = element.tagName === 'INPUT' ? 'input' : 'change';
+      element.addEventListener(eventName, () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => form.submit(), element.tagName === 'INPUT' ? 350 : 0);
+      });
+    });
+  </script>
+
+
+  </main>
+</div>
+</body>
+</html>

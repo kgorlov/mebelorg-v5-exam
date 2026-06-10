@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="panel">
+  <div class="toolbar">
+    <h2 class="page-title">Заказы</h2>
+    {% if is_admin %}
+      <a class="btn-link" href="{% url 'order_create' %}">Добавить заказ</a>
+    {% endif %}
+  </div>
+</div>
+
+{% if orders %}
+  <div class="panel">
+    <table class="order-table">
+      <thead>
+      <tr>
+        <th>Номер</th>
+        <th>Артикул</th>
+        <th>Статус</th>
+        <th>Адрес пункта выдачи</th>
+        <th>Дата заказа</th>
+        <th>Дата выдачи</th>
+        <th>Клиент</th>
+        <th>Код</th>
+        {% if is_admin %}<th>Действия</th>{% endif %}
+      </tr>
+      </thead>
+      <tbody>
+      {% for order in orders %}
+        <tr>
+          <td>
+            {% if is_admin %}
+              <a class="row-link" href="{% url 'order_edit' order.id %}">{{ order.number }}</a>
+            {% else %}
+              {{ order.number }}
+            {% endif %}
+          </td>
+          <td>{{ order.items_text }}</td>
+          <td>{{ order.status }}</td>
+          <td>{{ order.pickup_point.address }}</td>
+          <td>{{ order.order_date|default:'Не указана' }}</td>
+          <td>{{ order.delivery_date|default:'Не указана' }}</td>
+          <td>{% if order.client %}{{ order.client.full_name }}{% else %}<span class="muted">Не указан</span>{% endif %}</td>
+          <td>{{ order.receive_code }}</td>
+          {% if is_admin %}
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="{% url 'order_edit' order.id %}">Редактировать</a>
+                <a class="btn-link danger" href="{% url 'order_delete' order.id %}">Удалить</a>
+              </div>
+            </td>
+          {% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% else %}
+  <div class="empty">Заказы не найдены.</div>
+{% endif %}
+{% endblock %}

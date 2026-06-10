@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="panel">
+  <h2 class="page-title">Удаление товара</h2>
+  <p>Вы собираетесь удалить товар:</p>
+  <p><strong>{{ product.name }}</strong></p>
+  <p class="muted">Операция необратима. Если товар присутствует в заказе, удаление будет запрещено.</p>
+  <form method="post" class="actions">
+    {% csrf_token %}
+    <button class="btn danger" type="submit">Удалить</button>
+    <a class="btn-link secondary" href="{% url 'product_list' %}">Назад</a>
+  </form>
+</section>
+{% endblock %}

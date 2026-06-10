@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Блок-схема</title>
+<style>
+@page { size: A3 landscape; margin: 10mm; }
+body {
+    margin: 0;
+    font-family: Calibri, Arial, sans-serif;
+    color: #111;
+    background: #fff;
+}
+.page {
+    width: 100%;
+}
+svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+</style>
+</head>
+<body>
+<div class="page">
+<svg viewBox="0 0 1800 1240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flowchart">
+<defs>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+<path d="M 0 0 L 12 6 L 0 12 z" fill="#0000ff"/>
+</marker>
+</defs>
+<text x="40" y="34" font-family="Calibri, Arial, sans-serif" font-size="24" font-weight="700" fill="#111">Блок-схема алгоритма работы приложения</text>
+<text x="40" y="62" font-family="Calibri, Arial, sans-serif" font-size="15" fill="#444">Формы, проверка авторизации, роли пользователей и переходы между экранами.</text>
+<g><path d="M 745.0 375.0 L 315.0 375.0 L 315.0 500.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="500.0" y="360.0" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Да</text></g>
+<g><path d="M 1055.0 375.0 L 1475.0 375.0 L 1475.0 500.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="1230.0" y="360.0" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Нет</text></g>
+<g><path d="M 1320.0 705.0 L 900.0 705.0 L 900.0 810.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="1090.0" y="690.0" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Да</text></g>
+<g><path d="M 1630.0 705.0 L 1710.0 705.0 L 1710.0 805.0 L 1475.0 805.0 L 1475.0 830.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="1640.0" y="695.0" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Нет</text></g>
+<g><path d="M 900.0 151.0 L 900.0 165.5 L 900.0 165.5 L 900.0 180.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/></g>
+<g><path d="M 900.0 262.0 L 900.0 281.0 L 900.0 281.0 L 900.0 300.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/></g>
+<g><path d="M 1475.0 590.0 L 1475.0 610.0 L 1475.0 610.0 L 1475.0 630.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/></g>
+<g><path d="M 900.0 900.0 L 900.0 917.5 L 900.0 917.5 L 900.0 935.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/></g>
+<g><path d="M 900.0 1017.0 L 900.0 1020.0 L 295.0 1020.0 L 295.0 1030.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="918.0" y="1014.0" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Клиент</text></g>
+<g><path d="M 900.0 1017.0 L 900.0 1023.5 L 900.0 1023.5 L 900.0 1030.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="918.0" y="1017.5" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Менеджер</text></g>
+<g><path d="M 900.0 1017.0 L 900.0 1020.0 L 1505.0 1020.0 L 1505.0 1030.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/><text x="918.0" y="1014.0" font-family="Calibri, Arial, sans-serif" font-size="16" font-style="italic" fill="#0000ff" style="paint-order:stroke;stroke:#fff;stroke-width:4">Админ</text></g>
+<g><path d="M 900.0 1134.0 L 900.0 1144.5 L 900.0 1144.5 L 900.0 1155.0" fill="none" stroke="#0000ff" stroke-width="3" marker-end="url(#arrow)"/></g>
+<g><rect x="720" y="85" width="360" height="66" rx="33.0" ry="33.0" fill="#00ffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="126.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Начало</text></g>
+<g><rect x="600" y="180" width="600" height="82" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="215.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Окно входа</text><text x="900.0" y="243.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">логин, пароль или гостевой вход</text></g>
+<g><polygon points="900.0,300 1055,375.0 900.0,450 745,375.0" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="362.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Выбран</text><text x="900.0" y="388.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">гостевой вход?</text></g>
+<g><rect x="80" y="500" width="470" height="118" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="315.0" y="539.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Гость</text><text x="315.0" y="567.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">просмотр товаров без поиска,</text><text x="315.0" y="595.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">фильтрации и сортировки</text></g>
+<g><rect x="1240" y="500" width="470" height="90" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="1475.0" y="539.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Проверка логина и пароля</text><text x="1475.0" y="567.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">по данным из БД</text></g>
+<g><polygon points="1475.0,630 1630,705.0 1475.0,780 1320,705.0" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="1475.0" y="692.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Данные</text><text x="1475.0" y="718.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">верны?</text></g>
+<g><rect x="1240" y="830" width="470" height="90" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="1475.0" y="869.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Сообщение об ошибке</text><text x="1475.0" y="897.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">возврат к окну входа</text></g>
+<g><rect x="650" y="810" width="500" height="90" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="849.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Определить роль пользователя</text><text x="900.0" y="877.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">клиент, менеджер, администратор</text></g>
+<g><rect x="650" y="935" width="500" height="82" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="970.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Показать ФИО справа сверху</text><text x="900.0" y="998.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">открыть интерфейс роли</text></g>
+<g><rect x="60" y="1030" width="470" height="104" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="295.0" y="1062.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Клиент</text><text x="295.0" y="1090.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">список товаров из БД</text><text x="295.0" y="1118.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">без поиска, фильтра и сортировки</text></g>
+<g><rect x="595" y="1030" width="610" height="104" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="1062.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Менеджер</text><text x="900.0" y="1090.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">поиск, фильтр скидки, сортировка</text><text x="900.0" y="1118.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">просмотр заказов</text></g>
+<g><rect x="1270" y="1030" width="470" height="104" rx="14" ry="14" fill="#ffffff" stroke="#0000ff" stroke-width="3"/><text x="1505.0" y="1062.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Администратор</text><text x="1505.0" y="1090.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">CRUD товаров и заказов</text><text x="1505.0" y="1118.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">запрет удаления товара из заказа</text></g>
+<g><rect x="650" y="1155" width="500" height="66" rx="33.0" ry="33.0" fill="#00ffff" stroke="#0000ff" stroke-width="3"/><text x="900.0" y="1196.0" text-anchor="middle" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#111">Выход из любого интерфейса: очистить сессию</text></g>
+<text x="40" y="1220" font-family="Calibri, Arial, sans-serif" font-size="16" fill="#444">Во всех формах ошибки ввода показываются пользователю понятными сообщениями; после CRUD данные списка обновляются.</text>
+</svg>
+</div>
+</body>
+</html>

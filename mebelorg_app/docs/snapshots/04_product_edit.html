@@ -1,0 +1,200 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактирование товара | МебельОрг</title>
+  <link rel="icon" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png">
+  <link rel="stylesheet" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/css/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png" alt="Логотип МебельОрг">
+      <div>
+        <h1>МебельОрг</h1>
+        <div class="muted">Редактирование товара</div>
+      </div>
+    </div>
+    
+      <div class="user-box">
+        <strong>Никифорова Анна Семеновна</strong><br>
+        <span>Администратор</span>
+      </div>
+    
+  </header>
+
+  <main class="container">
+    
+      <nav class="toolbar panel" aria-label="Навигация">
+        <a class="btn-link secondary" href="/products/">Товары</a>
+        
+          <a class="btn-link secondary" href="/orders/">Заказы</a>
+        
+        <a class="btn-link" href="/logout/">Выйти</a>
+      </nav>
+    
+
+    
+
+    
+<section class="panel">
+  <h2 class="page-title">Редактирование товара</h2>
+  
+    <p class="muted">ID товара доступен только для чтения.</p>
+    <div class="field">
+      <label>ID товара</label>
+      <input value="5" readonly>
+    </div>
+  
+</section>
+
+<form method="post" enctype="multipart/form-data" class="panel form-grid" novalidate>
+  <input type="hidden" name="csrfmiddlewaretoken" value="4wmySIExZ0xs6LGbre1wpf0MQ6ndObcBJQLawLYhwpU3chMUBHijHUgPTlWYEfxz">
+  
+
+  
+    <div class="field">
+      <label for="id_article">Артикул:</label>
+      <input type="text" name="article" value="F325D4" maxlength="30" required id="id_article">
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_name">Наименование товара:</label>
+      <textarea name="name" cols="40" rows="2" required id="id_name">
+Диван, Прямой диван, Диван-кровать Сити темно-коричневый. Квест-33</textarea>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_category">Категория товара:</label>
+      <select name="category" required id="id_category">
+  <option value="">---------</option>
+
+  <option value="2" selected>Диван</option>
+
+  <option value="3">Обувница</option>
+
+  <option value="5">Полка</option>
+
+  <option value="1">Прихожая</option>
+
+  <option value="4">Пуф</option>
+
+  <option value="6">Стул</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_description">Описание товара:</label>
+      <textarea name="description" cols="40" rows="4" id="id_description">
+Прямой диван-кровать Сити - это современное и функциональное решение для вашего дома.</textarea>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_manufacturer">Производитель:</label>
+      <select name="manufacturer" required id="id_manufacturer">
+  <option value="">---------</option>
+
+  <option value="4">RIDBERG</option>
+
+  <option value="1">SVМЕБЕЛЬ</option>
+
+  <option value="3" selected>Инвуд</option>
+
+  <option value="2">Мебелони</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_supplier">Поставщик:</label>
+      <select name="supplier" required id="id_supplier">
+  <option value="">---------</option>
+
+  <option value="4">KRYLOVMANUFACTURA</option>
+
+  <option value="3" selected>ЗолотоеРуно</option>
+
+  <option value="2">Кромма</option>
+
+  <option value="1">Стройландия</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_price">Цена:</label>
+      <input type="number" name="price" value="14322.00" step="0.01" required id="id_price">
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_unit">Единица измерения:</label>
+      <select name="unit" required id="id_unit">
+  <option value="">---------</option>
+
+  <option value="1" selected>шт.</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_stock">Кол-во на складе:</label>
+      <input type="number" name="stock" value="3" min="0" required id="id_stock">
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_discount">Действующая скидка:</label>
+      <input type="number" name="discount" value="18.00" step="0.01" required id="id_discount">
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_image_upload">Загрузить новое фото:</label>
+      <input type="file" name="image_upload" accept="image/*" id="id_image_upload">
+      
+      
+    </div>
+  
+
+  <div class="field">
+    <label>Текущее изображение</label>
+    
+      <div class="product-photo"><img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/media/products/5.JPG" alt="Диван, Прямой диван, Диван-кровать Сити темно-коричневый. Квест-33"></div>
+    
+    <span class="muted small">Новое фото будет сохранено в папку приложения и ограничено размером 300×200 пикселей.</span>
+  </div>
+
+  <div class="actions">
+    <button type="submit">Сохранить</button>
+    
+      <a class="btn-link secondary" href="/products/edit-cancel/">Отменить</a>
+    
+  </div>
+</form>
+
+  </main>
+</div>
+</body>
+</html>

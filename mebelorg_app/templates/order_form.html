@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="panel">
+  <h2 class="page-title">{{ title }}</h2>
+  {% if order %}
+    <p class="muted">Номер заказа: {{ order.number }}</p>
+  {% else %}
+    <p class="muted">Номер заказа будет рассчитан автоматически.</p>
+  {% endif %}
+</section>
+
+<form method="post" class="panel form-grid" novalidate>
+  {% csrf_token %}
+  {% if form.non_field_errors %}
+    {% for error in form.non_field_errors %}
+      <div class="message error">{{ error }}</div>
+    {% endfor %}
+  {% endif %}
+
+  {% for field in form %}
+    <div class="field">
+      {{ field.label_tag }}
+      {{ field }}
+      {% if field.help_text %}
+        <span class="muted small">{{ field.help_text }}</span>
+      {% endif %}
+      {% for error in field.errors %}
+        <div class="message error">{{ error }}</div>
+      {% endfor %}
+    </div>
+  {% endfor %}
+
+  <div class="actions">
+    <button type="submit">Сохранить</button>
+    <a class="btn-link secondary" href="{% url 'order_list' %}">Назад</a>
+  </div>
+</form>
+{% endblock %}

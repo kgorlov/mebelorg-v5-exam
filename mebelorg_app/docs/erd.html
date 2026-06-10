@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ER-диаграмма</title>
+<style>
+@page { size: A3 landscape; margin: 10mm; }
+body {
+    margin: 0;
+    font-family: Calibri, Arial, sans-serif;
+    color: #111;
+    background: #fff;
+}
+.page {
+    width: 100%;
+}
+svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+</style>
+</head>
+<body>
+<div class="page">
+<svg viewBox="0 0 1800 1100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ER diagram">
+<defs>
+</defs>
+<text x="40" y="34" font-family="Calibri, Arial, sans-serif" font-size="24" font-weight="700" fill="#111">ER-диаграмма базы данных ООО "МебельОрг"</text>
+<text x="40" y="62" font-family="Calibri, Arial, sans-serif" font-size="15" fill="#444">Таблицы, ключи и связи. Типы данных опущены по требованию задания.</text>
+<text x="40" y="90" font-family="Calibri, Arial, sans-serif" font-size="16" fill="#444">Обозначения: PK - первичный ключ, FK - внешний ключ, UK - уникальный ключ; 1:M - связь один-ко-многим.</text>
+<g><path d="M 190.0 240.0 L 190.0 310.0 L 880.0 310.0 L 880.0 350.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="182.0" y="258.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="872.0" y="344.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 555.0 240.0 L 555.0 310.0 L 880.0 310.0 L 880.0 350.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="547.0" y="258.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="872.0" y="344.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 920.0 240.0 L 920.0 310.0 L 880.0 310.0 L 880.0 350.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="912.0" y="258.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="872.0" y="344.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 1250.0 240.0 L 1250.0 310.0 L 880.0 310.0 L 880.0 350.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="1242.0" y="258.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="872.0" y="344.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 1605.0 312.0 L 1605.0 720.0 L 1050.0 720.0 L 1050.0 780.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="1597.0" y="330.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="1042.0" y="774.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 220.0 954.0 L 220.0 740.0 L 1050.0 740.0 L 1050.0 780.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="212.0" y="972.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="1042.0" y="774.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 580.0 930.0 L 580.0 760.0 L 1050.0 760.0 L 1050.0 780.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="572.0" y="948.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="1042.0" y="774.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 880.0 720.0 L 880.0 740.0 L 1590.0 740.0 L 1590.0 800.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="872.0" y="738.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="1582.0" y="794.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g><path d="M 1050.0 1054.0 L 1050.0 760.0 L 1590.0 760.0 L 1590.0 800.0" fill="none" stroke="#0000ff" stroke-width="3"/><text x="1042.0" y="1072.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">1</text><text x="1582.0" y="794.0" font-family="Calibri, Arial, sans-serif" font-size="18" font-weight="700" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:4">M</text></g>
+<g>
+<rect x="1450" y="110" width="310" height="202" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="1450" y="110" width="310" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="1468" y="139" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_useraccount</text>
+<text x="1468" y="182" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="1468" y="206" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">role</text>
+<text x="1468" y="230" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">full_name</text>
+<text x="1468" y="254" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">login</tspan></text>
+<text x="1468" y="278" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">password</text>
+</g>
+<g>
+<rect x="40" y="110" width="300" height="130" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="40" y="110" width="300" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="58" y="139" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_category</text>
+<text x="58" y="182" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="58" y="206" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">name</tspan></text>
+</g>
+<g>
+<rect x="390" y="110" width="330" height="130" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="390" y="110" width="330" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="408" y="139" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_manufacturer</text>
+<text x="408" y="182" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="408" y="206" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">name</tspan></text>
+</g>
+<g>
+<rect x="770" y="110" width="300" height="130" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="770" y="110" width="300" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="788" y="139" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_supplier</text>
+<text x="788" y="182" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="788" y="206" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">name</tspan></text>
+</g>
+<g>
+<rect x="1120" y="110" width="260" height="130" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="1120" y="110" width="260" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="1138" y="139" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_unit</text>
+<text x="1138" y="182" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="1138" y="206" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">name</tspan></text>
+</g>
+<g>
+<rect x="500" y="350" width="760" height="370" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="500" y="350" width="760" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="518" y="379" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_product</text>
+<text x="518" y="422" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="518" y="446" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">article</tspan></text>
+<text x="518" y="470" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">name</text>
+<text x="518" y="494" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">unit_id</tspan></text>
+<text x="518" y="518" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">price</text>
+<text x="518" y="542" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">supplier_id</tspan></text>
+<text x="518" y="566" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">manufacturer_id</tspan></text>
+<text x="518" y="590" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">category_id</tspan></text>
+<text x="518" y="614" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">discount</text>
+<text x="518" y="638" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">stock</text>
+<text x="518" y="662" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">description</text>
+<text x="518" y="686" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">image</text>
+</g>
+<g>
+<rect x="40" y="800" width="360" height="154" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="40" y="800" width="360" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="58" y="829" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_pickuppoint</text>
+<text x="58" y="872" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="58" y="896" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">number</tspan></text>
+<text x="58" y="920" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">address</text>
+</g>
+<g>
+<rect x="430" y="800" width="300" height="130" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="430" y="800" width="300" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="448" y="829" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_orderstatus</text>
+<text x="448" y="872" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="448" y="896" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">name</tspan></text>
+</g>
+<g>
+<rect x="790" y="780" width="520" height="274" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="790" y="780" width="520" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="808" y="809" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_order</text>
+<text x="808" y="852" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="808" y="876" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">UK</tspan><tspan dx="8">number</tspan></text>
+<text x="808" y="900" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">order_date</text>
+<text x="808" y="924" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">delivery_date</text>
+<text x="808" y="948" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">pickup_point_id</tspan></text>
+<text x="808" y="972" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">client_id</tspan></text>
+<text x="808" y="996" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">receive_code</text>
+<text x="808" y="1020" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">status_id</tspan></text>
+</g>
+<g>
+<rect x="1420" y="800" width="340" height="202" rx="18" fill="#ffffff" stroke="#0000ff" stroke-width="3"/>
+<rect x="1420" y="800" width="340" height="46" rx="18" fill="#00ffff" stroke="#0000ff" stroke-width="3"/>
+<text x="1438" y="829" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="700" fill="#111">store_orderitem</text>
+<text x="1438" y="872" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">PK</tspan><tspan dx="8">id</tspan></text>
+<text x="1438" y="896" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">order_id</tspan></text>
+<text x="1438" y="920" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111"><tspan font-weight="700" fill="#0000ff">FK</tspan><tspan dx="8">product_id</tspan></text>
+<text x="1438" y="944" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">quantity</text>
+<text x="1438" y="968" font-family="Calibri, Arial, sans-serif" font-size="17" fill="#111">Связующая таблица</text>
+</g>
+</svg>
+</div>
+</body>
+</html>

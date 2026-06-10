@@ -1,0 +1,128 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="panel">
+  <div class="toolbar">
+    <h2 class="page-title">Список товаров</h2>
+    {% if is_admin %}
+      <a class="btn-link" href="{% url 'product_create' %}">Добавить товар</a>
+    {% endif %}
+  </div>
+</div>
+
+{% if can_filter %}
+  <form method="get" class="panel" data-autosubmit>
+    <div class="filters">
+      <div class="field">
+        <label for="q">Поиск</label>
+        <input id="q" type="search" name="q" value="{{ query }}" placeholder="Поиск по текстовым полям">
+      </div>
+      <div class="field">
+        <label for="discount">Действующая скидка</label>
+        <select id="discount" name="discount">
+          <option value="all" {% if discount_range == 'all' %}selected{% endif %}>Все диапазоны</option>
+          <option value="0-10" {% if discount_range == '0-10' %}selected{% endif %}>0-10,99%</option>
+          <option value="11-14" {% if discount_range == '11-14' %}selected{% endif %}>11-14,99%</option>
+          <option value="15" {% if discount_range == '15' %}selected{% endif %}>15% и более</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">Сортировка</label>
+        <select id="sort" name="sort">
+          <option value="" {% if not sort %}selected{% endif %}>По наименованию</option>
+          <option value="price_asc" {% if sort == 'price_asc' %}selected{% endif %}>Цена по возрастанию</option>
+          <option value="price_desc" {% if sort == 'price_desc' %}selected{% endif %}>Цена по убыванию</option>
+          <option value="stock_asc" {% if sort == 'stock_asc' %}selected{% endif %}>Остаток по возрастанию</option>
+          <option value="stock_desc" {% if sort == 'stock_desc' %}selected{% endif %}>Остаток по убыванию</option>
+        </select>
+      </div>
+    </div>
+  </form>
+{% endif %}
+
+{% if products %}
+  <div class="panel">
+    <table class="product-table">
+      <thead>
+      <tr>
+        <th>Фото</th>
+        <th>Товар</th>
+        <th>Категория</th>
+        <th>Производитель</th>
+        <th>Поставщик</th>
+        <th>Цена</th>
+        <th>Ед.</th>
+        <th>На складе</th>
+        <th>Скидка</th>
+        {% if is_admin %}<th>Действия</th>{% endif %}
+      </tr>
+      </thead>
+      <tbody>
+      {% for product in products %}
+        <tr class="product-row {{ product.row_state }}">
+          <td class="product-photo">
+            {% if product.image %}
+              <img src="{{ product.image.url }}" alt="{{ product.name }}">
+            {% else %}
+              <img src="{% static 'img/picture.png' %}" alt="Изображение отсутствует">
+            {% endif %}
+          </td>
+          <td>
+            <div class="stack">
+              {% if is_admin %}
+                <a class="row-link" href="{% url 'product_edit' product.id %}">
+                  <strong>{{ product.name }}</strong>
+                </a>
+              {% else %}
+                <strong>{{ product.name }}</strong>
+              {% endif %}
+              <span class="muted">Артикул: {{ product.article }}</span>
+              <span>{{ product.description }}</span>
+            </div>
+          </td>
+          <td>{{ product.category }}</td>
+          <td>{{ product.manufacturer }}</td>
+          <td>{{ product.supplier }}</td>
+          <td>
+            {% if product.has_discount %}
+              <div><span class="price-old">{{ product.price|floatformat:2 }} ₽</span></div>
+              <div><span class="price-final">{{ product.final_price|floatformat:2 }} ₽</span></div>
+            {% else %}
+              {{ product.price|floatformat:2 }} ₽
+            {% endif %}
+          </td>
+          <td>{{ product.unit }}</td>
+          <td>{{ product.stock }}</td>
+          <td>{{ product.discount|floatformat:2 }}%</td>
+          {% if is_admin %}
+            <td>
+              <div class="stack">
+                <a class="btn-link secondary" href="{% url 'product_edit' product.id %}">Редактировать</a>
+                <a class="btn-link danger" href="{% url 'product_delete' product.id %}">Удалить</a>
+              </div>
+            </td>
+          {% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% else %}
+  <div class="empty">Товары не найдены.</div>
+{% endif %}
+
+{% if can_filter %}
+  <script>
+    const form = document.querySelector('[data-autosubmit]');
+    let timer = null;
+    form.querySelectorAll('input, select').forEach((element) => {
+      const eventName = element.tagName === 'INPUT' ? 'input' : 'change';
+      element.addEventListener(eventName, () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => form.submit(), element.tagName === 'INPUT' ? 350 : 0);
+      });
+    });
+  </script>
+{% endif %}
+{% endblock %}

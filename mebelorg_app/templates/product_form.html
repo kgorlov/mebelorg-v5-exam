@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="panel">
+  <h2 class="page-title">{{ title }}</h2>
+  {% if is_edit %}
+    <p class="muted">ID товара доступен только для чтения.</p>
+    <div class="field">
+      <label>ID товара</label>
+      <input value="{{ product.id }}" readonly>
+    </div>
+  {% endif %}
+</section>
+
+<form method="post" enctype="multipart/form-data" class="panel form-grid" novalidate>
+  {% csrf_token %}
+  {% if form.non_field_errors %}
+    {% for error in form.non_field_errors %}
+      <div class="message error">{{ error }}</div>
+    {% endfor %}
+  {% endif %}
+
+  {% for field in form %}
+    <div class="field">
+      {{ field.label_tag }}
+      {{ field }}
+      {% if field.help_text %}
+        <span class="muted small">{{ field.help_text }}</span>
+      {% endif %}
+      {% for error in field.errors %}
+        <div class="message error">{{ error }}</div>
+      {% endfor %}
+    </div>
+  {% endfor %}
+
+  <div class="field">
+    <label>Текущее изображение</label>
+    {% if product and product.image %}
+      <div class="product-photo"><img src="{{ product.image.url }}" alt="{{ product.name }}"></div>
+    {% else %}
+      <div class="product-photo"><img src="{% static 'img/picture.png' %}" alt="Изображение отсутствует"></div>
+    {% endif %}
+    <span class="muted small">Новое фото будет сохранено в папку приложения и ограничено размером 300×200 пикселей.</span>
+  </div>
+
+  <div class="actions">
+    <button type="submit">Сохранить</button>
+    {% if is_edit %}
+      <a class="btn-link secondary" href="{% url 'product_edit_cancel' %}">Отменить</a>
+    {% else %}
+      <a class="btn-link secondary" href="{% url 'product_list' %}">Назад</a>
+    {% endif %}
+  </div>
+</form>
+{% endblock %}

@@ -1,0 +1,203 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редактирование заказа | МебельОрг</title>
+  <link rel="icon" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png">
+  <link rel="stylesheet" href="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/css/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <img src="file:///C:/Users/user/Desktop/exam/mebelorg_app/static/img/icon.png" alt="Логотип МебельОрг">
+      <div>
+        <h1>МебельОрг</h1>
+        <div class="muted">Редактирование заказа</div>
+      </div>
+    </div>
+    
+      <div class="user-box">
+        <strong>Никифорова Анна Семеновна</strong><br>
+        <span>Администратор</span>
+      </div>
+    
+  </header>
+
+  <main class="container">
+    
+      <nav class="toolbar panel" aria-label="Навигация">
+        <a class="btn-link secondary" href="/products/">Товары</a>
+        
+          <a class="btn-link secondary" href="/orders/">Заказы</a>
+        
+        <a class="btn-link" href="/logout/">Выйти</a>
+      </nav>
+    
+
+    
+
+    
+<section class="panel">
+  <h2 class="page-title">Редактирование заказа</h2>
+  
+    <p class="muted">Номер заказа: 1</p>
+  
+</section>
+
+<form method="post" class="panel form-grid" novalidate>
+  <input type="hidden" name="csrfmiddlewaretoken" value="7RjbUQ0KJgYNNa0e895TW6Nc0WNn2BalMbINyTkugFloTG6XiCmGeL3f3bm8SFvj">
+  
+
+  
+    <div class="field">
+      <label for="id_status">Статус заказа:</label>
+      <select name="status" required id="id_status">
+  <option value="">---------</option>
+
+  <option value="2">Завершен</option>
+
+  <option value="1" selected>Новый</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_pickup_point">Адрес пункта выдачи:</label>
+      <select name="pickup_point" required id="id_pickup_point">
+  <option value="">---------</option>
+
+  <option value="1" selected>420151, г. Лесной, ул. Вишневая, 32</option>
+
+  <option value="2">125061, г. Лесной, ул. Подгорная, 8</option>
+
+  <option value="3">630370, г. Лесной, ул. Шоссейная, 24</option>
+
+  <option value="4">400562, г. Лесной, ул. Зеленая, 32</option>
+
+  <option value="5">614510, г. Лесной, ул. Маяковского, 47</option>
+
+  <option value="6">410542, г. Лесной, ул. Светлая, 46</option>
+
+  <option value="7">620839, г. Лесной, ул. Цветочная, 8</option>
+
+  <option value="8">443890, г. Лесной, ул. Коммунистическая, 1</option>
+
+  <option value="9">603379, г. Лесной, ул. Спортивная, 46</option>
+
+  <option value="10">603721, г. Лесной, ул. Гоголя, 41</option>
+
+  <option value="11">410172, г. Лесной, ул. Северная, 13</option>
+
+  <option value="12">614611, г. Лесной, ул. Молодежная, 50</option>
+
+  <option value="13">454311, г.Лесной, ул. Новая, 19</option>
+
+  <option value="14">660007, г.Лесной, ул. Октябрьская, 19</option>
+
+  <option value="15">603036, г. Лесной, ул. Садовая, 4</option>
+
+  <option value="16">394060, г.Лесной, ул. Фрунзе, 43</option>
+
+  <option value="17">410661, г. Лесной, ул. Школьная, 50</option>
+
+  <option value="18">625590, г. Лесной, ул. Коммунистическая, 20</option>
+
+  <option value="19">625683, г. Лесной, ул. 8 Марта</option>
+
+  <option value="20">450983, г.Лесной, ул. Комсомольская, 26</option>
+
+  <option value="21">394782, г. Лесной, ул. Чехова, 3</option>
+
+  <option value="22">603002, г. Лесной, ул. Дзержинского, 28</option>
+
+  <option value="23">450558, г. Лесной, ул. Набережная, 30</option>
+
+  <option value="24">344288, г. Лесной, ул. Чехова, 1</option>
+
+  <option value="25">614164, г.Лесной,  ул. Степная, 30</option>
+
+  <option value="26">394242, г. Лесной, ул. Коммунистическая, 43</option>
+
+  <option value="27">660540, г. Лесной, ул. Солнечная, 25</option>
+
+  <option value="28">125837, г. Лесной, ул. Шоссейная, 40</option>
+
+  <option value="29">125703, г. Лесной, ул. Партизанская, 49</option>
+
+  <option value="30">625283, г. Лесной, ул. Победы, 46</option>
+
+  <option value="31">614753, г. Лесной, ул. Полевая, 35</option>
+
+  <option value="32">426030, г. Лесной, ул. Маяковского, 44</option>
+
+  <option value="33">450375, г. Лесной ул. Клубная, 44</option>
+
+  <option value="34">625560, г. Лесной, ул. Некрасова, 12</option>
+
+  <option value="35">630201, г. Лесной, ул. Комсомольская, 17</option>
+
+  <option value="36">190949, г. Лесной, ул. Мичурина, 26</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_client">ФИО авторизированного клиента:</label>
+      <select name="client" id="id_client">
+  <option value="">---------</option>
+
+  <option value="10">Ворсин Петр Евгеньевич (Авторизированный клиент)</option>
+
+  <option value="8">Михайлюк Анна Вячеславовна (Авторизированный клиент)</option>
+
+  <option value="9">Ситдикова Елена Анатольевна (Авторизированный клиент)</option>
+
+  <option value="7" selected>Степанов Михаил Артёмович (Авторизированный клиент)</option>
+
+</select>
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_order_date">Дата заказа:</label>
+      <input type="date" name="order_date" value="2024-02-27" id="id_order_date">
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_delivery_date">Дата выдачи:</label>
+      <input type="date" name="delivery_date" value="2024-04-20" id="id_delivery_date">
+      
+      
+    </div>
+  
+    <div class="field">
+      <label for="id_items_text">Артикул:</label>
+      <textarea name="items_text" cols="40" rows="3" required aria-describedby="id_items_text_helptext" id="id_items_text">
+А112Т4, 2, G843H5, 2</textarea>
+      
+        <span class="muted small">Укажите пары &quot;артикул, количество&quot;, например: А112Т4, 2, G843H5, 1.</span>
+      
+      
+    </div>
+  
+
+  <div class="actions">
+    <button type="submit">Сохранить</button>
+    <a class="btn-link secondary" href="/orders/">Назад</a>
+  </div>
+</form>
+
+  </main>
+</div>
+</body>
+</html>
